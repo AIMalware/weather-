@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="main-container">
+
+        <!-- 1. Header Section -->
+        <header class="weather-header">
+
+            <!-- Weather Logo -->
+            <div class="weather-logo">🌤️</div>
+
+            <!-- App Title -->
+            <h1>Weather App</h1>
+
+            <!-- Subtitle -->
+            <p>Check real-time weather for any city</p>
+
+        </header>
+
+
+        <!-- 2. Search Section -->
+        <form class="search-section" id="weatherSearchForm">
+
+            <!-- Search Input -->
+            <input
+                type="text"
+                class="search-input"
+                id="cityInput"
+                placeholder="Enter city name (e.g., Bengaluru)"
+                autocomplete="off"
+                required
+            >
+
+            <!-- Search Button -->
+            <button type="submit" class="search-button">
+                🔍 Search
+            </button>
+
+        </form>
+
+
+        <!-- Status Message -->
+        <p id="statusMessage" role="status"></p>
+
+
+        <!-- 3. Current Weather Card -->
+        <div class="current-weather-card">
+
+            <!-- Location Section -->
+            <div class="location-section">
+
+                <!-- Location Details -->
+                <div class="location-details">
+
+                    <!-- Location Icon -->
+                    <span class="location-icon">📍</span>
+
+                    <!-- City Name -->
+                    <h2 class="city-name" id="cityName">
+                        Bengaluru, India
+                    </h2>
+
+                </div>
+
+                <!-- Last Updated Time -->
+                <p class="last-updated" id="lastUpdated">
+                    Last updated: --
+                </p>
+
+            </div>
+
+
+            <!-- Weather Information Section -->
+            <div class="weather-info">
+
+                <!-- Weather Details -->
+                <div class="weather-details">
+
+                    <!-- Temperature -->
+                    <h1 class="temperature" id="temperature">
+                        --°C
+                    </h1>
+
+                    <!-- Weather Condition -->
+                    <p class="weather-condition" id="weatherCondition">
+                        Loading weather...
+                    </p>
+
+                </div>
+
+
+                <!-- Weather Illustration Section -->
+                <div class="weather-illustration">
+
+                    <img
+                        src="images/partly-cloudy.png"
+                        alt="Weather condition"
+                        class="weather-icon"
+                        id="weatherIcon"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 4. Weather Details Section -->
+        <div class="weather-details-section">
+
+            <!-- Humidity Card -->
+            <div class="humidity-card">
+
+                <!-- Humidity Icon -->
+                <div class="humidity-icon">
+                    💧
+                </div>
+
+                <!-- Humidity Information -->
+                <div class="humidity-info">
+
+                    <!-- Label -->
+                    <h3 class="humidity-label">
+                        Humidity
+                    </h3>
+
+                    <!-- Humidity Value -->
+                    <p class="humidity-value" id="humidityValue">
+                        --%
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Wind Speed Card -->
+            <div class="wind-card">
+
+                <!-- Wind Icon -->
+                <div class="wind-icon">
+                    🌬️
+                </div>
+
+                <!-- Wind Information -->
+                <div class="wind-info">
+
+                    <!-- Label -->
+                    <h3 class="wind-label">
+                        Wind Speed
+                    </h3>
+
+                    <!-- Wind Speed Value -->
+                    <p class="wind-value" id="windValue">
+                        -- km/h
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
